@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Burgundy Suite & Resort
 
 An opulent luxury hotel & resort booking web application and property management system (PMS) engineered as a modern **Monorepo** with **Nuxt 3** (Vue 3 + Tailwind CSS v4), **Nest.js 10** REST API, **Cloudflare D1** (Serverless SQLite), and **Cloudflare R2** (Object Storage), deployed via **Vercel Multi-Services**.
@@ -65,3 +66,7 @@ This repository is configured to deploy as a unified **Vercel Multi-Services Pro
 - `/api/(.*)` routes directly to the **`backend`** service (NestJS).
 - `/(.*)` routes to the **`frontend`** service (Nuxt 3).
 - Inter-service binding automatically injects `BACKEND_URL` into the frontend service.
+=======
+# Burgundy-suite-Web_app-FINAL
+ITE-18 PROJECT (Online booking system)
+>>>>>>> origin/FULLSTACK-(Frontend_backend)
